@@ -1,0 +1,15 @@
+{
+  "ad_status": true,
+  "banner_home": false,
+  "banner_post_details": false,
+  "banner_category_details": false,
+  "banner_search": false,
+  "interstitial_post_list": true,
+  "native_ad_post_list": false,
+  "native_ad_category_list": false,
+  "app_open_ad_on_start": true,
+  "reward_ad_on": false,
+  "interstital_ad_click": 2,
+  "native_position": 1,
+  "reward_credit": 1
+}
